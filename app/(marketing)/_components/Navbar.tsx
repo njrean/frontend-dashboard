@@ -40,8 +40,8 @@ function Navbar() {
             {isAuthenticated && !isLoading && (
                <>
                   <Button variant="ghost" size="sm" asChild>
-                     <Link href="/home">
-                        Home
+                     <Link href="/workspace">
+                        Workspace
                      </Link>
                   </Button>
                   <UserButton

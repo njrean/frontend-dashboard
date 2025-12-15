@@ -1,6 +1,6 @@
 "use client"
 import { Settings } from "lucide-react"
-import { Button } from "./ui/button"
+import { Button } from "../../../components/ui/button"
 import {
    Sidebar,
    SidebarContent,
@@ -12,9 +12,10 @@ import {
 } from "@/components/ui/sidebar"
 
 
-import { UserBadge } from "./UserBadge"
+import { UserBadge } from "../../../components/UserBadge"
+import SettingDialog from "./SettingDialog"
 
-function AppSidebar() {
+function WorkspaceSidebar() {
    const {
       state,
       open,
@@ -44,20 +45,7 @@ function AppSidebar() {
          </SidebarContent>
 
          <SidebarFooter>
-            {open ? (
-               <Button
-                  variant="ghost"
-                  className="flex items-center justify-start">
-                  <Settings />
-                  Settings
-               </Button>
-
-            ) : (
-               <Button
-                  variant="ghost">
-                  <Settings />
-               </Button>
-            )}
+            <SettingDialog open={open} />
          </SidebarFooter>
 
       </Sidebar>
@@ -65,4 +53,4 @@ function AppSidebar() {
    )
 }
 
-export default AppSidebar
+export default WorkspaceSidebar

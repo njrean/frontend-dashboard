@@ -23,16 +23,16 @@ export default function RootLayout({
          <body
             className={`${inter.className} h-full antialiased`}
          >
-            <ConvexClientProvider>
-               <ThemeProvider
-                  attribute="class"
-                  defaultTheme="system"
-                  enableSystem
-                  disableTransitionOnChange
-                  storageKey="demon-theme">
+            <ThemeProvider
+               attribute="class"
+               defaultTheme="system"
+               enableSystem
+               disableTransitionOnChange
+               storageKey="demon-theme">
+               <ConvexClientProvider>
                   {children}
-               </ThemeProvider>
-            </ConvexClientProvider>
+               </ConvexClientProvider>
+            </ThemeProvider>
 
          </body>
       </html>

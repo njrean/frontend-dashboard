@@ -30,7 +30,7 @@ function Heading() {
          )}
          {isAuthenticated && !isLoading && (
             <Button asChild>
-               <Link href="/home">
+               <Link href="/workspace">
                   Let's Start
                   <ArrowRight />
                </Link>

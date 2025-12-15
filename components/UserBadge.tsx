@@ -1,27 +1,19 @@
-import {
-   Avatar,
-   AvatarFallback,
-   AvatarImage,
-} from "@/components/ui/avatar"
-import { UserButton } from "@clerk/clerk-react"
+import { UserButton, useUser } from "@clerk/clerk-react"
 import { useConvexAuth } from "convex/react"
 import { Spinner } from "./Spinner"
+import { useTheme } from "next-themes";
 
 export function UserBadge() {
    const { isLoading } = useConvexAuth()
-
+   const { user } = useUser()
    return (
       <div className="flex flex-row items-center gap-3 w-[180px]">
-         {/* <Avatar>
-            <AvatarImage src="https://github.com/shadcn.png" alt="@shadcn" />
-            <AvatarFallback>CN</AvatarFallback>
-         </Avatar> */}
          {isLoading ? (
             <Spinner size="lg" />
          ) : (
             <UserButton />
          )}
-         <p className="text-sm font-bold truncate">Natcha Janphiphatnawakit</p>
+         <p className="text-sm font-bold truncate">{user?.fullName}</p>
       </div>
    )
 }

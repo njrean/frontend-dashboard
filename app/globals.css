@@ -122,15 +122,18 @@
    }
 }
 
+
 .cl-internal-1k7jtru {
-   background-color: white;
    mask-image: none;
+   background: var(--primary-foreground);
 }
 
 .cl-internal-1fpq5at {
-   color: black;
+   color: var(--primary)
 }
 
-.cl-formButtonPrimary {
-   background-color: black;
+.cl-internal-1ljmodc {
+   box-shadow: none;
+   border-width: thin;
+   border-color: var(--sidebar-border);
 }
